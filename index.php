@@ -25,7 +25,7 @@
 
                 <div class="card shadow">
 
-                    <div class="card-header bg-primary text-white">
+                    <div class="card-header 45 bg-primary text-white">
                         <h3 class="text-center mb-0">
                             Sistema de Feedback
                         </h3>
