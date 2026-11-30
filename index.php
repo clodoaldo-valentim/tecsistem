@@ -80,13 +80,17 @@
                         </form>
 
                         <?php
+                             echo "<div class='alert alert-success mt-3'> Feedback enviado com sucesso!</div>";
+                            } else {
+                                echo "<div class='alert alert-danger mt-3'> Erro ao enviar feedback!</div>";
+                            }
 
-                        if (isset($_POST['enviar'])) {
-
-                            $nome = trim($_POST["nome"]);
-                            $email = trim($_POST["email"]);
+                        echo(isset($_POST['enviar'])) {
+trim($_POST["nome"]);
+                            $email = system
+                            $nome = m($_POST["email"]);
                             $categoria = trim($_POST["categoria"]);
-                            $avaliacao = trim($_POST["avaliacao"]);
+                            $avaliacao = bool   $_POST["avaliacao"]);
                             $mensagem = trim($_POST["mensagem"]);
 
                             $sql = "INSERT INTO feedbacks (nome, email, categoria, avaliacao, mensagem) VALUES (?, ?, ?, ?, ?)";
