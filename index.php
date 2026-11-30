@@ -64,7 +64,7 @@
                                     <option value="2">2 - Ruim</option>
                                     <option value="3">3 - Regular</option>
                                     <option value="4">4 - Bom</option>
-                                    <option value="5">5 - Excelente</option>
+                                    <option value="5">5 - Bom demais</option>
                                 </select>
                             </div>
 
