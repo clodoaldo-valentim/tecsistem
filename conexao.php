@@ -2,7 +2,7 @@
 
 $servidor = "localhost";
 $usuario = "root";
-$senha = "";
+$senha = "54545";
 $banco = "sistema_feedback";
 
 $conn = new mysqli($servidor, $usuario, $senha, $banco);
