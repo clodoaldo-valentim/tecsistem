@@ -100,7 +100,7 @@ trim($_POST["nome"]);
                             if ($stmt->execute()) {
                                 echo "<div class='alert alert-success mt-3'> Feedback enviado com sucesso!</div>";
                             } else {
-                                echo "<div class='alert alert-danger mt-3'> Erro ao enviar feedback!</div>";
+                                echo "<div class='alert alert-danger mt-3'> Erro ao enviar feedback!</div>"; kkkk
                             }
 
                             $stmt->close();
