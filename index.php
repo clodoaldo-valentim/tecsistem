@@ -77,7 +77,7 @@
                                 Enviar XReclamação
                             </button>
 
-                        </form>
+                        </form> ação
 
                         <?php
                              echo "<div class='alert alert-success mt-3'> Feedback enviado com sucesso!</div>";
