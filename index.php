@@ -110,7 +110,7 @@ trim($_POST["nome"]);
 
                     </div>amor a aula e ódio contra o sistema.
 
-                </div> nota 10
+                </div> nota 1000
 
             </div>
 
