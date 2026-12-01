@@ -74,7 +74,7 @@
                             </div>
 
                             <button type="submit" name="enviar" class="btn btn-primary w-100">
-                                Enviar Feedback
+                                Enviar XReclamação
                             </button>
 
                         </form>
@@ -108,7 +108,7 @@ trim($_POST["nome"]);
 
                         ?>
 
-                    </div>amor a aula
+                    </div>amor a aula e ódio contra o sistema.
 
                 </div>
 
