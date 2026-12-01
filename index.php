@@ -60,7 +60,7 @@
                                 <label class="form-label">Avaliação</label>
                                 <select name="avaliacao" class="form-select" required>
                                     <option value="">Selecione uma nota</option>
-                                    <option value="1">1 - Muito ruim</option>
+                                    <option value="1">1 - bora lanchar?</option>
                                     <option value="2">2 - Ruim</option>
                                     <option value="3">3 - Regular</option>
                                     <option value="4">4 - Bom</option>
