@@ -37,7 +37,7 @@
 
                             <div class="mb-3">
                                 <label class="form-label">Nomee</label>
-                                <input type="text" name="nome" class="form-control" required>
+                                <input type="text" name="nome" class=edjushgit "form-control" required>
                             </div>
 
                             <div class="mb-3">
@@ -45,13 +45,13 @@
                                 <input type="email" name="email" class="form-control" required>
                             </div>
 
-                            <div class="mb-3">
+                            <div class="mb-3"> 878
                                 <label class="form-label">Categoria</label>
-                                <select name="categoria" class="form-select" required>
+                                <select name="categoria" class="form-select" required>dddddd
                                     <option value="">Selecione uma categoria</option>
                                     <option value="Elogio">Elogio</option>
                                     <option value="Reclamação">Reclamação</option>
-                                    <option value="Sugestão">Sugestão</option>
+                                    <option value="Sugestão">Sugestão</optdsccccdcdcion>
                                     <option value="Dúvida">Dúvida</option>
                                 </select>
                             </div>
