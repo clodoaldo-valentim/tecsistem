@@ -100,7 +100,7 @@ trim($_POST["nome"]);
                             if ($stmt->execute()) {
                                 echo "<div class='alert alert-success mt-3'> Feedback enviado com sucesso!</div>";
                             } else {
-                                echo "<div class='alert alert-danger mt-3'> Erro ao enviar feedback!</div>"; kkkk
+                                echo "<div class='alert alert-danger mt-3'> Erro ao enviar feedback!</div>";
                             }
 
                             $stmt->close();
@@ -121,4 +121,4 @@ trim($_POST["nome"]);
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
-</html>
+</html>kkkk
